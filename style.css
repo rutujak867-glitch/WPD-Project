@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: beige;   
+    margin: 0;
+    text-align: center;
+    color: saddlebrown;
+}
+
+header {
+    background-color: brown;
+    color: ivory;
+    padding: 20px;
+    font-size: 28px;
+}
+
+nav {
+    background-color: tan;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: ivory;
+}
+
+section {
+    padding: 20px;
+}
+
+img {
+    width: 200px;
+    height: 150px;
+    margin: 15px;
+    border-radius: 10px;
+    border: 3px solid brown;
+}
+img:hover{
+transform: scale(1.1);
+box-shadow:0 8px 20px gray;
+}
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 70%;
+    background-color: ivory;
+}
+
+th {
+    background-color: brown;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid tan;
+}
+
+form {
+    background-color: ivory;
+    display: inline-block;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid tan;
+}
+
+input, textarea {
+    width: 200px;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid tan;
+}
+
+input[type="submit"] {
+    background-color: brown;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: chocolate;
+}
+
+footer {
+    background-color: brown;
+    color: ivory;
+    padding: 10px;
+    margin-top: 20px;
+}
